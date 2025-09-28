@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "LO01 Gedang Premium",
+    "price": 200,
+    "image": "gambar/Gedang.jpg"
+  },
+  {
+    "id": 2,
+    "name": "LO02 Gedang Premium",
+    "price": 300,
+    "image": "gambar/Gedang.jpg"
+  },
+  {
+    "id": 3,
+    "name": "LO03 Gedang Premium",
+    "price": 400,
+    "image": "gambar/Gedang.jpg"
+  },
+  {
+    "id": 4,
+    "name": "LO04 Gedang Premium",
+    "price": 500,
+    "image": "gambar/Gedang.jpg"
+  },
+  {
+    "id": 5,
+    "name": "LO05 Gedang Premium",
+    "price": 600,
+    "image": "gambar/Gedang.jpg"
+  },
+  {
+    "id": 6,
+    "name": "LO06 Gedang Premium",
+    "price": 7700,
+    "image": "gambar/Gedang.jpg"
+  }
+]
